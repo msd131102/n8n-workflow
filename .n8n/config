@@ -1,0 +1,7 @@
+{
+  "nodes": {
+    "packages": [
+      "n8n-nodes-cronlytic"
+    ]
+  }
+}
